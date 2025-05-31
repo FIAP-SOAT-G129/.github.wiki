@@ -1,6 +1,6 @@
 # Entrega Fase 1
 
-## Dicionário de linguagem Ubíqua
+## 📖 Dicionário de linguagem Ubíqua
 Linguagem ubíqua é um vocabulário comum e claro, criado em conjunto com o time, que representa o domínio do negócio e será usado em todo o projeto.
 
 |Palavras| Significado |
@@ -17,7 +17,7 @@ Linguagem ubíqua é um vocabulário comum e claro, criado em conjunto com o tim
 | Pedido | Conjunto de itens selecionados pelo cliente, com informações dos produtos e status. É enviado para a cozinha após a confirmação do pagamento. |
 | Status do Pedido | Indicação do andamento do pedido, como: **Recebido**, **Em preparo**, **Pronto para retirada**, **Finalizado**. |
 
-## Mapeamento de domínios
+## 🗺️ Mapeamento de domínios
 
 **Domínio Principal**  
 Pedidos - Criação e gerenciamento do fluxo de pedidos junto ao controle de status e fila de preparação.  
@@ -32,8 +32,23 @@ Pedidos - Criação e gerenciamento do fluxo de pedidos junto ao controle de sta
 - Autenticação e Autorização  
 - Notificação: Alertas de status do pedido
 
-## DDD - Event Storming
+## ⚡ DDD - Event Storming
 
 Realizamos a dinâmica de Event Storming e construimos no *FigJam* o passo a passo das definições:  [Event Storming](https://www.figma.com/board/28btebardkJyuiyZxriKTn/Event-Storming?node-id=0-1&t=JRxRxp3Oqs0ju6Uk-1)
 
 No board é possível verificar que organizamos por fases e definimos também os agregados e contextos delimitados.
+
+## 🎥 Vídeo de Apresentação
+
+A seguir, apresentamos um vídeo demonstrativo da execução da aplicação e do banco de dados utilizando **Docker Compose**. O objetivo é mostrar os passos necessários para subir a aplicação de forma completa, assim como informações relevantes sobre o funcionamento geral do projeto.
+
+### 🔧 Conteúdo Demonstrado
+
+- Apresentação do Domain Storytelling e Event Storming
+- Estrutura do projeto
+- Como executar o projeto via Docker Compose
+- Teste de endpoints básicos via Postman ou navegador
+
+### ▶️ Assista ao vídeo
+
+[![Clique para assistir ao vídeo](https://img.youtube.com/vi/Rupph6fTEhI/mqdefault.jpg)](https://www.youtube.com/watch?v=Rupph6fTEhI)
