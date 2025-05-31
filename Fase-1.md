@@ -38,6 +38,12 @@ Realizamos a dinâmica de Event Storming e construimos no *FigJam* o passo a pas
 
 No board é possível verificar que organizamos por fases e definimos também os agregados e contextos delimitados.
 
+## 🔗 Repositório do Projeto
+
+Você pode acessar o código-fonte completo dessa primeria fase do projeto através do repositório no GitHub:
+
+[➡️ Acessar repositório no GitHub](https://github.com/FIAP-SOAT-G129/fastfood-fase1)
+
 ## 🎥 Vídeo de Apresentação
 
 A seguir, apresentamos um vídeo demonstrativo da execução da aplicação e do banco de dados utilizando **Docker Compose**. O objetivo é mostrar os passos necessários para subir a aplicação de forma completa, assim como informações relevantes sobre o funcionamento geral do projeto.
