@@ -1,4 +1,4 @@
-# Entrega Fase 2
+# 2️⃣ Entrega Fase 2
 
 ## 🧠 Padrão Arquitetural
 
