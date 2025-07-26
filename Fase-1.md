@@ -1,4 +1,4 @@
-# Entrega Fase 1
+# 1️⃣ Entrega Fase 1
 
 ## 📖 Dicionário de linguagem Ubíqua
 Linguagem ubíqua é um vocabulário comum e claro, criado em conjunto com o time, que representa o domínio do negócio e será usado em todo o projeto.
