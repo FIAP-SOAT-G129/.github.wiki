@@ -95,7 +95,7 @@ external/
 
 ---
 
-**Fluxo da Arquitetura**
+### 🔄 Fluxo da Arquitetura
 
 ```
 [ REST Controller (external/api) ]
@@ -111,7 +111,7 @@ external/
 
 ---
 
-**Vantagens desta Arquitetura**
+### 🎯 Vantagens desta Arquitetura
 
 - ✅ Domínio isolado e testável
 - ✅ Baixo acoplamento entre camadas
@@ -132,8 +132,6 @@ Apesar de a aplicação ter sido desenvolvida utilizando alguns padrões arquite
 
 Esses problemas impactavam diretamente a experiência do cliente, comprometendo o tempo de espera, a confiabilidade do sistema e, consequentemente, a imagem da lanchonete.
 
-
-
 ## 🚀 Solução com Kubernetes (K8s)
 
 Para resolver esses desafios e garantir que o sistema continue performando bem mesmo sob alta carga, foi adotado o **Kubernetes (K8s)** como plataforma de orquestração de contêineres. 
@@ -149,3 +147,7 @@ Os principais recursos utilizados foram:
 - **Load Balancer**: distribui o tráfego de forma eficiente entre as instâncias da aplicação, assegurando uma experiência fluida para o usuário.
 
 - **Volumes Persistentes e StatefulSets**: garantem a integridade e persistência dos dados no banco PostgreSQL, mesmo durante reinicializações ou atualizações da aplicação.
+
+## 🪝 Implementação de Webhook
+
+A integração com o Mercado Pago foi pensada para permitir que o sistema da lanchonete acompanhe, em tempo real, o status dos pagamentos realizados pelos clientes — seja via totens de autoatendimento, aplicativo ou atendente...
