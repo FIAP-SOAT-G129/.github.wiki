@@ -132,8 +132,6 @@ Apesar de a aplicação ter sido desenvolvida utilizando alguns padrões de estr
 
 Esses problemas impactavam diretamente a experiência do cliente, comprometendo o tempo de espera, a confiabilidade do sistema e, consequentemente, a imagem da lanchonete.
 
----
-
 ## 🚀 Solução com Kubernetes (K8s)
 
 Para resolver esses desafios e garantir que o sistema continue performando bem mesmo sob alta carga, foi adotado o **Kubernetes (K8s)** como plataforma de orquestração de contêineres. Os principais recursos utilizados foram:
