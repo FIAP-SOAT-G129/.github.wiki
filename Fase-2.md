@@ -100,13 +100,17 @@ external/
 ```
 [ REST Controller (external/api) ]
          ↓
-[ Controller Impl (core/adapter/in) ]
+[ Controller (core/adapter/in) ]
+         ↓
+[ Gateway (core/adapter/out) ]
          ↓
 [ Use Case (core/application/usecases) ]
          ↓
+[ Resposta é retornada ao Controller ]
+         ↓
 [ Presenter (core/adapter/out) ]
          ↓
-[ Resposta é retornada ao Controller ]
+[ Resposta é retornada ao REST Controller ]
 ```
 
 ---
