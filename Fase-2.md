@@ -117,3 +117,31 @@ external/
 - ✅ Baixo acoplamento entre camadas
 - ✅ Fácil de trocar frameworks, banco de dados, ou APIs
 - ✅ Alta manutenibilidade e escalabilidade
+
+
+## 🧩 Situação Problema
+
+Com o sucesso crescente da lanchonete e sua recente expansão, o volume de clientes atendidos diariamente aumentou significativamente — especialmente em horários de pico e durante ações promocionais. Essa alta demanda tem gerado um número expressivo de requisições simultâneas à aplicação, como pedidos sendo feitos via totens de autoatendimento, atualizações de status dos pedidos pela cozinha, e acessos administrativos para gestão de produtos e acompanhamento em tempo real.
+
+Apesar de a aplicação ter sido desenvolvida utilizando alguns padrões de estrutura como arquitetura hexagonal e limpa, surgiram gargalos de performance e instabilidade em momentos críticos, como:
+
+- ⚠️ Lentidão no processamento de pedidos simultâneos;
+- ⚠️ Falhas momentâneas no envio dos pedidos para a cozinha;
+- ⚠️ Interface travando ou apresentando mensagens de erro durante a finalização do pagamento;
+- ⚠️ Dificuldade de escalar a aplicação manualmente para suportar campanhas promocionais.
+
+Esses problemas impactavam diretamente a experiência do cliente, comprometendo o tempo de espera, a confiabilidade do sistema e, consequentemente, a imagem da lanchonete.
+
+---
+
+## 🚀 Solução com Kubernetes (K8s)
+
+Para resolver esses desafios e garantir que o sistema continue performando bem mesmo sob alta carga, foi adotado o **Kubernetes (K8s)** como plataforma de orquestração de contêineres. Os principais recursos utilizados foram:
+
+- **Autoescalonamento Horizontal (HPA)**: permite ajustar automaticamente o número de instâncias da aplicação conforme a demanda, garantindo estabilidade nos horários de pico.
+
+- **ConfigMaps e Secrets**: facilitam o gerenciamento seguro de configurações e dados sensíveis, como integrações com gateways de pagamento.
+
+- **Load Balancer**: distribui o tráfego de forma eficiente entre as instâncias da aplicação, assegurando uma experiência fluida para o usuário.
+
+- **Volumes Persistentes e StatefulSets**: garantem a integridade e persistência dos dados no banco PostgreSQL, mesmo durante reinicializações ou atualizações da aplicação.
