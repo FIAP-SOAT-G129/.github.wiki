@@ -151,3 +151,29 @@ Os principais recursos utilizados foram:
 ## 🪝 Implementação de Webhook
 
 A integração com o Mercado Pago foi pensada para permitir que o sistema da lanchonete acompanhe, em tempo real, o status dos pagamentos realizados pelos clientes — seja via totens de autoatendimento, aplicativo ou atendente...
+
+## 🔗 Repositório do Projeto
+
+Você pode acessar o código-fonte completo dessa segunda fase do projeto através do repositório no GitHub:
+
+[➡️ Acessar repositório no GitHub](https://github.com/FIAP-SOAT-G129/fastfood-fase2)
+
+## 🎥 Vídeo de Apresentação
+
+Neste vídeo demonstrativo, apresentamos a solução desenvolvida para a lanchonete, com foco na **arquitetura limpa**, além de destacar o funcionamento da API e a infraestrutura moderna adotada para garantir **escalabilidade, resiliência e manutenção eficiente**.
+
+O vídeo evidencia como o sistema responde sob demanda crescente, mostra o funcionamento dos principais **endpoints REST**, e detalha a **execução da aplicação utilizando Kubernetes (K8s)** com suporte a recursos como autoescalonamento, balanceamento de carga e configuração segura por meio de Helm Charts.
+
+Além disso, é apresentada a integração com o serviço de pagamento **Mercado Pago**, destacando a implementação do **webhook** responsável por receber e processar notificações de status de pagamento em tempo real.
+
+### 🔧 Conteúdo Demonstrado
+
+- Visão geral da arquitetura limpa e hexagonal aplicada ao projeto
+- Funcionamento e testes dos principais endpoints REST da API
+- Execução e gerenciamento da aplicação via **Kubernetes**, com Helm para provisionamento
+- Estratégias de autoescalonamento, balanceamento de carga e persistência de dados
+- Integração com o Mercado Pago via webhook de notificação de pagamento
+
+### ▶️ Assista ao vídeo
+
+[![Clique para assistir ao vídeo](https://img.youtube.com/vi/Rupph6fTEhI/mqdefault.jpg)](https://www.youtube.com/watch?v=Rupph6fTEhI)
