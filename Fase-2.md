@@ -123,7 +123,7 @@ external/
 
 Com o sucesso crescente da lanchonete e sua recente expansão, o volume de clientes atendidos diariamente aumentou significativamente — especialmente em horários de pico e durante ações promocionais. Essa alta demanda tem gerado um número expressivo de requisições simultâneas à aplicação, como pedidos sendo feitos via totens de autoatendimento, atualizações de status dos pedidos pela cozinha, e acessos administrativos para gestão de produtos e acompanhamento em tempo real.
 
-Apesar de a aplicação ter sido desenvolvida utilizando alguns padrões de estrutura como arquitetura hexagonal e limpa, surgiram gargalos de performance e instabilidade em momentos críticos, como:
+Apesar de a aplicação ter sido desenvolvida utilizando alguns padrões arquiteturais, surgiram gargalos de performance e instabilidade em momentos críticos, como:
 
 - ⚠️ Lentidão no processamento de pedidos simultâneos;
 - ⚠️ Falhas momentâneas no envio dos pedidos para a cozinha;
