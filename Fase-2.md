@@ -4,7 +4,7 @@
 
 Atualizamos o projeto para adotar a **Arquitetura Limpa (Clean Architecture)** combinada com os princípios da **Arquitetura Hexagonal (Ports and Adapters)** aplicada na primeira fase. O objetivo é garantir uma separação clara de responsabilidades, manter o núcleo de negócio isolado de implementações externas e facilitar a escalabilidade, testabilidade e manutenção do sistema.
 
-Estrutura de Pastas Geral
+**Estrutura de Pastas Geral**
 
 ```
 core/
@@ -60,8 +60,6 @@ exceptions/
 enums/
 ```
 
-***
-
 `external/` – Implementações externas (infraestrutura)
 
 Contém tudo o que está fora da lógica central do sistema: frameworks, persistência, controladores REST, etc.
@@ -97,7 +95,7 @@ external/
 
 ---
 
-Fluxo da Arquitetura
+**Fluxo da Arquitetura**
 
 ```
 [ REST Controller (external/api) ]
@@ -113,7 +111,7 @@ Fluxo da Arquitetura
 
 ---
 
-Vantagens desta Arquitetura
+**Vantagens desta Arquitetura**
 
 - ✅ Domínio isolado e testável
 - ✅ Baixo acoplamento entre camadas
