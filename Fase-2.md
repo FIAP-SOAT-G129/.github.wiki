@@ -4,7 +4,7 @@
 
 Atualizamos o projeto para adotar a **Arquitetura Limpa (Clean Architecture)** combinada com os princípios da **Arquitetura Hexagonal (Ports and Adapters)** aplicada na primeira fase. O objetivo é garantir uma separação clara de responsabilidades, manter o núcleo de negócio isolado de implementações externas e facilitar a escalabilidade, testabilidade e manutenção do sistema.
 
-### Estrutura de Pastas Geral
+Estrutura de Pastas Geral
 
 ```
 core/
@@ -14,11 +14,11 @@ external/
 - `core/`: Contém toda a **regra de negócio pura**, interfaces de entrada/saída, e casos de uso.
 - `external/`: Contém as implementações concretas de frameworks, banco de dados, APIs REST e outros detalhes periféricos.
 
-###  `core/` – Camada Central da Aplicação
+`core/` – Camada Central da Aplicação
 
 Aqui estão os elementos essenciais do domínio e da lógica de negócio, totalmente desacoplados de frameworks e tecnologias externas.
 
-#### `adapter/in/` – Adaptadores de Entrada
+`adapter/in/` – Adaptadores de Entrada
 
 - **Função**: Permitem que o mundo externo entre na aplicação.
 - **Responsáveis por**: Receber requisições e traduzi-las para ações internas.
@@ -32,7 +32,7 @@ adapter/
     └── dtos/
 ```
 
-#### `adapter/out/` – Adaptadores de Saída
+`adapter/out/` – Adaptadores de Saída
 
 - **Função**: Permitem que a aplicação se comunique com o mundo externo (DB, APIs, UI).
 - **Responsáveis por**: Implementar interfaces definidas pelo domínio para persistência, comunicação externa, etc.
@@ -46,11 +46,11 @@ adapter/
     └── mappers/
 ```
 
-#### `application/usecases/` – Casos de Uso
+`application/usecases/` – Casos de Uso
 
 - **Função**: Coordena a lógica de negócio com base em regras da aplicação.
 
-#### `domains/` – Regra de Negócio
+`domains/` – Regra de Negócio
 
 - **Função**: Contém o **coração do sistema**: entidades de domínio, regras e validações.
 
@@ -60,11 +60,13 @@ exceptions/
 enums/
 ```
 
-### `external/` – Implementações externas (infraestrutura)
+***
+
+`external/` – Implementações externas (infraestrutura)
 
 Contém tudo o que está fora da lógica central do sistema: frameworks, persistência, controladores REST, etc.
 
-#### `api/` – Camada Web/API
+`api/` – Camada Web/API
 
 - **Advices**: Tratamento global de exceções (ex: `@ControllerAdvice`)
 - **REST Controllers**: Implementações reais de endpoints REST, geralmente chamam os controladores do `core`.
@@ -76,26 +78,26 @@ external/
     └── controllers/   → Controllers REST com endpoints reais da aplicação
 ```
 
-#### `dtos/` – Objetos de Transferência Externos
+`dtos/` – Objetos de Transferência Externos
 
 - DTOs utilizados para requisições REST.
 
-#### `entities/` – Entidades de Persistência
+`entities/` – Entidades de Persistência
 
 - Representações das entidades de domínio para uso com frameworks como JPA/Hibernate.
 
-#### `repositories/` – Implementações de persistência
+`repositories/` – Implementações de persistência
 
 - Definição das interfaces JPA.
 - Repositórios concretos que implementam os `datasources` definidos no `core` e utilizam do JPA.
 
-#### `mappers/` – Conversores externos
+`mappers/` – Conversores externos
 
 - Traduzem entre DTOs do domínio (`core/adapter/in/dtos`) e entidades de persistência (`external/entities`)
 
 ---
 
-### Fluxo da Arquitetura
+Fluxo da Arquitetura
 
 ```
 [ REST Controller (external/api) ]
@@ -111,7 +113,7 @@ external/
 
 ---
 
-### Vantagens desta Arquitetura
+Vantagens desta Arquitetura
 
 - ✅ Domínio isolado e testável
 - ✅ Baixo acoplamento entre camadas
