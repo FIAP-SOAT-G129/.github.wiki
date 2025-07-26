@@ -93,8 +93,6 @@ external/
 
 - Traduzem entre DTOs do domínio (`core/adapter/in/dtos`) e entidades de persistência (`external/entities`)
 
----
-
 ### 🔄 Fluxo da Arquitetura
 
 ```
@@ -112,8 +110,6 @@ external/
          ↓
 [ Resposta é retornada ao REST Controller ]
 ```
-
----
 
 ### 🎯 Vantagens desta Arquitetura
 
