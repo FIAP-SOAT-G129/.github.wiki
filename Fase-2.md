@@ -136,8 +136,6 @@ Esses problemas impactavam diretamente a experiência do cliente, comprometendo 
 
 Para resolver esses desafios e garantir que o sistema continue performando bem mesmo sob alta carga, foi adotado o **Kubernetes (K8s)** como plataforma de orquestração de contêineres. 
 
-![](https://placehold.co/1024x1200)
-
 Os principais recursos utilizados foram:
 
 - **Autoescalonamento Horizontal (HPA)**: permite ajustar automaticamente o número de instâncias da aplicação conforme a demanda, garantindo estabilidade nos horários de pico.
@@ -147,6 +145,14 @@ Os principais recursos utilizados foram:
 - **Load Balancer**: distribui o tráfego de forma eficiente entre as instâncias da aplicação, assegurando uma experiência fluida para o usuário.
 
 - **Volumes Persistentes e StatefulSets**: garantem a integridade e persistência dos dados no banco PostgreSQL, mesmo durante reinicializações ou atualizações da aplicação.
+
+### 📊 Diagrama da Arquitetura no Kubernetes
+
+Abaixo está o diagrama que representa visualmente a arquitetura da aplicação implantada no Kubernetes. Ele ilustra os principais componentes e suas interações entre outros recursos utilizados.
+
+🔗 [Acessar o diagrama no Figma](https://www.figma.com/board/JkW302IMIlk5SkB34vFXzW/Diagrama-Arch-K8s?node-id=0-1&t=CZ0CqrNbjJSmFjqu-1)
+
+> O diagrama serve como apoio para entender como a infraestrutura está organizada e como a aplicação é orquestrada para garantir escalabilidade, resiliência e desempenho sob alta carga.
 
 ## 🪝 Implementação de Webhook
 
