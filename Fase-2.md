@@ -156,7 +156,22 @@ Abaixo está o diagrama que representa visualmente a arquitetura da aplicação 
 
 ## 🪝 Implementação de Webhook
 
-A integração com o Mercado Pago foi pensada para permitir que o sistema da lanchonete acompanhe, em tempo real, o status dos pagamentos realizados pelos clientes — seja via totens de autoatendimento, aplicativo ou atendente...
+A integração com o Mercado Pago permite que o sistema da lanchonete seja notificado, em tempo real, sobre mudanças no status dos pagamentos realizados pelos clientes.
+
+Sempre que um pagamento sofre uma atualização, o Mercado Pago envia uma notificação HTTP para o endpoint:
+
+**`POST /v1/webhook/payment`**
+
+Esse endpoint executa os seguintes passos:
+
+1. **Recebe o ID do pagamento** através do corpo da notificação enviada pelo Mercado Pago;
+2. **Consulta o status atual** da transação via chamada à API do Mercado Pago (`GET /merchant_orders/{id}`);
+3. **Verifica se o pagamento foi aprovado**;
+4. Se aprovado:
+   - Atualiza o status do **pagamento para "concluído"** no sistema interno;
+   - Atualiza o status do **pedido correspondente para "preparando"**, liberando-o para a cozinha ou produção.
+
+Esse fluxo garante que o sistema reaja corretamente às notificações, mantendo a consistência entre o status do pagamento e o andamento do pedido, sem depender de ações manuais ou polling constante.
 
 ## 🔗 Repositório do Projeto
 
