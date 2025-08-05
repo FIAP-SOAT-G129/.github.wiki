@@ -98,6 +98,18 @@ external/
 
 - Traduzem entre DTOs do domínio (`core/adapter/in/dtos`) e entidades de persistência (`external/entities`)
 
+`client/` – Clientes HTTP externos
+
+- Interfaces que se comunicam com APIs externas usando ferramentas como Feign.
+- Contêm contratos para endpoints de serviços terceiros (ex: Mercado Pago, Stripe, etc).
+- Isolam a lógica de consumo de serviços externos do restante da aplicação.
+
+`provider/` – Implementações de provedores externos
+
+- Adaptam as chamadas feitas pelos clients externos aos formatos e contratos usados internamente.
+- Implementam interfaces de datasource definidos no core, encapsulando a lógica de integração.
+- Responsáveis por converter dados externos em DTOs internos com uso de mappers.
+
 `config/` – Configurações de infraestrutura
 
 - Contém configurações globais da aplicação, como interceptadores, beans e propriedades externas.
@@ -170,7 +182,7 @@ A integração com o Mercado Pago permite que o sistema da lanchonete seja notif
 
 Sempre que um pagamento sofre uma atualização, o Mercado Pago envia uma notificação HTTP para o endpoint:
 
-**`POST /v1/webhook/payment`**
+**`POST /v1/payments/webhook`**
 
 Esse endpoint executa os seguintes passos:
 
@@ -178,7 +190,7 @@ Esse endpoint executa os seguintes passos:
 2. **Consulta o status atual** da transação via chamada à API do Mercado Pago (`GET /merchant_orders/{id}`);
 3. **Verifica se o pagamento foi aprovado**;
 4. Se aprovado:
-   - Atualiza o status do **pagamento para "concluído"** no sistema interno;
+   - Atualiza o status do **pagamento para "confirmado"** no sistema interno;
    - Atualiza o status do **pedido correspondente para "preparando"**, liberando-o para a cozinha ou produção.
 
 Esse fluxo garante que o sistema reaja corretamente às notificações, mantendo a consistência entre o status do pagamento e o andamento do pedido, sem depender de ações manuais ou polling constante.
