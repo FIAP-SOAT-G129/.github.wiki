@@ -20,7 +20,7 @@ Aqui estão os elementos essenciais do domínio e da lógica de negócio, totalm
 
 `adapter/in/` – Adaptadores de Entrada
 
-- **Função**: Permitem que o mundo externo entre na aplicação.
+- **Função**: Permitem que o mundo externo acesse a aplicação.
 - **Responsáveis por**: Receber requisições e traduzi-las para ações internas.
 
 ```
@@ -50,14 +50,22 @@ adapter/
 
 - **Função**: Coordena a lógica de negócio com base em regras da aplicação.
 
+```
+application/
+└── usecases/
+    ├── interfaces
+    └── impls
+```
+
 `domains/` – Regra de Negócio
 
 - **Função**: Contém o **coração do sistema**: entidades de domínio, regras e validações.
 
 ```
-entities/
-exceptions/
-enums/
+domains/
+├── entities
+├── enums
+└── exceptions
 ```
 
 `external/` – Implementações externas (infraestrutura)
@@ -73,12 +81,9 @@ Contém tudo o que está fora da lógica central do sistema: frameworks, persist
 external/
 └── api/
     ├── advices/       → Exceções HTTP e validações
-    └── controllers/   → Controllers REST com endpoints reais da aplicação
+    ├── controllers/   → Controllers REST com endpoints reais da aplicação
+    └── dto/           → Objetos de Transferência Externos utilizados para requisições REST.
 ```
-
-`dtos/` – Objetos de Transferência Externos
-
-- DTOs utilizados para requisições REST.
 
 `entities/` – Entidades de Persistência
 
@@ -92,6 +97,11 @@ external/
 `mappers/` – Conversores externos
 
 - Traduzem entre DTOs do domínio (`core/adapter/in/dtos`) e entidades de persistência (`external/entities`)
+
+`config/` – Configurações de infraestrutura
+
+- Contém configurações globais da aplicação, como interceptadores, beans e propriedades externas.
+- Utilizada para definir comportamentos específicos de bibliotecas como Feign, Spring, etc.
 
 ### 🔄 Fluxo da Arquitetura
 
