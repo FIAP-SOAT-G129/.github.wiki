@@ -219,4 +219,4 @@ Além disso, é apresentada a integração com o serviço de pagamento **Mercado
 
 ### ▶️ Assista ao vídeo
 
-[![Clique para assistir ao vídeo](https://img.youtube.com/vi/Rupph6fTEhI/mqdefault.jpg)](https://www.youtube.com/watch?v=Rupph6fTEhI)
+[![Clique para assistir ao vídeo](https://img.youtube.com/vi/N4QN3SHbjPA/mqdefault.jpg)](https://www.youtube.com/watch?v=N4QN3SHbjPA)
