@@ -1,4 +1,4 @@
-# 🏠 Home – Tech Challenge FastFood
+# 🏠 Tech Challenge FastFood
 
 Bem-vindo(a) à Wiki do projeto **FastFood** desenvolvido durante a pós-graduação em **Arquitetura de Software (11SOAT)** na **FIAP**.  
 Aqui você encontra a documentação das fases do desafio, tecnologias utilizadas e referências para estudo.  
