@@ -81,9 +81,3 @@ _Completar com link/figura de arquitetura em cloud, integrando banco, API Gatewa
 ## 🎥 Vídeo de Apresentação
 
 _Completar com link para o vídeo de apresentação da arquitetura, pipelines e funcionamento da solução._
-
----
-
-## 🎯 Conclusão
-
-_Completar com pontos fortes, aprendizados e benefícios da modelagem e infraestrutura implementada nesta fase._
