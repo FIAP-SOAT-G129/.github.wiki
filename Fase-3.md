@@ -38,7 +38,7 @@ A modelagem do banco segue os princípios de **normalização até a 3ª Forma N
 Para melhor visualização da modelagem, utilize o diagrama abaixo ou acesse pelo link externo:
 
 - 📷 [Imagem do Diagrama](./docs/diagrama-banco.png)  
-- 🔗 [Versão online do diagrama](https://link-diagrama.com)  
+- 🔗 [Versão online do diagrama](https://www.mermaidchart.com/app/projects/16e2e92e-f4fb-49a0-a17d-4c7417d830ef/diagrams/2d794a1c-8ea5-4610-ba7d-031e82667698/version/v0.1/edit)  
 
 ---
 
