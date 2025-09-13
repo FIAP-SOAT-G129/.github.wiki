@@ -1,11 +1,11 @@
 # 3️⃣ Entrega Fase 3
 
-## 🧠 Banco de Dados e Modelagem
+## 🛢️ Banco de Dados e Modelagem
 
 Nesta fase, evoluímos a solução para estruturar e documentar o **banco de dados do sistema de autoatendimento** da lanchonete.  
 Foi escolhida uma abordagem **relacional (SQL)** para atender às necessidades de consistência, integridade e relacionamentos entre entidades críticas como **clientes, pedidos, produtos, combos e pagamentos**.
 
-### ✅ Justificativa da Escolha (SQL)
+### 📄 Justificativa da Escolha (SQL)
 
 - **Integridade referencial** com uso de *foreign keys*;  
 - **Transações ACID**, essenciais para etapas críticas como pedidos e pagamentos;  
@@ -20,9 +20,7 @@ Foi escolhida uma abordagem **relacional (SQL)** para atender às necessidades d
 - Disponível em **serviços gerenciados** de cloud (AWS RDS, Azure Database, GCP CloudSQL);  
 - **Open Source, confiável e com grande comunidade**.
 
----
-
-## 📐 Padrões de Modelagem
+### 📐 Padrões de Modelagem
 
 A modelagem do banco segue os princípios de **normalização até a 3ª Forma Normal (3FN)**.  
 
@@ -35,9 +33,7 @@ A modelagem do banco segue os princípios de **normalização até a 3ª Forma N
 - Uso de **cascade deletes** e **set null** para manter consistência;  
 - Enums (`order_status`, `payment_status`) para padronizar valores de status.
 
----
-
-## 📊 Diagrama do Banco de Dados
+### 📊 Diagrama do Banco de Dados
 
 Para melhor visualização da modelagem, utilize o diagrama abaixo ou acesse pelo link externo:
 
