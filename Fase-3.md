@@ -45,19 +45,41 @@ Para melhor visualização da modelagem, utilize o diagrama abaixo ou acesse pel
 
 ## 🧩 Situação Problema
 
-_Completar com o texto oficial sobre a expansão do sistema e a necessidade de infraestrutura robusta._
+- À medida que a lanchonete foi crescendo, ficou cada vez mais difícil atender todos os pedidos com rapidez e precisão. Clientes fazem combinações personalizadas, e a cozinha precisa receber essas informações de forma clara e imediata.
+
+- Com o aumento do movimento, também surgiu a necessidade de organizar melhor os sistemas que dão suporte ao funcionamento do negócio e garantir que os dados dos clientes e dos pedidos sejam protegidos. Foi então que se percebeu a importância de migrar parte da operação para a nuvem, garantindo que os pedidos sejam processados corretamente, que os clientes possam ser identificados de maneira simples e segura, e que tudo funcione de forma integrada e confiável, mesmo nos horários mais movimentados.
 
 ---
 
 ## 🚀 Solução em Cloud
 
-_Completar com explicação sobre escolha da cloud, uso de RDS, funções serverless, API Gateway e boas práticas adotadas._
+- A solução foi desenvolvida na AWS Cloud para garantir escalabilidade, segurança e alta disponibilidade, aproveitando a integração nativa entre serviços      gerenciados.
+
+- O fluxo inicia no Amazon API Gateway, que atua como ponto de entrada seguro para todas as requisições externas. Ele direciona as chamadas para duas funções AWS Lambda que compõem o fluxo de autenticação e consulta de clientes:
+
+   - Lambda Login: recebe solicitações externas contendo o CPF e consulta os dados do cliente diretamente no backend hospedado no Amazon EKS, por meio do Network Load Balancer (NLB). O cliente não precisa informar senha — apenas o CPF.
+
+    - Lambda Auth: funciona como Custom Authorizer do API Gateway, validando tokens JWT antes de permitir o acesso aos endpoints protegidos. O segredo   usado na validação é obtido do AWS Secrets Manager, garantindo segurança e centralização das credenciais.
+
+- O serviço principal da aplicação é executado no Amazon EKS (Elastic Kubernetes Service), que fornece gerenciamento automatizado de contêineres e integração com o ECR (Elastic Container Registry), onde as imagens são armazenadas e versionadas. O Amazon RDS (PostgreSQL) é usado como banco de dados relacional.
+
+- Toda comunicação entre serviços ocorre de forma privada via AWS Private Link, mantendo o tráfego interno dentro da VPC.
+
 
 ---
 
 ## 🔒 Segurança e Boas Práticas
 
-_Completar com políticas de segurança aplicadas, uso de Secrets, IAM roles e proteção de branchs no CI/CD._
+- A arquitetura foi projetada com foco em segurança, isolamento de recursos e controle de acesso entre os componentes da solução.
+
+- A autenticação é centralizada no API Gateway, que integra a Lambda Auth para validar tokens JWT antes de permitir o acesso às rotas protegidas. Os tokens são assinados com uma chave armazenada no AWS Secrets Manager.
+
+- As credenciais da AWS são utilizadas diretamente nos pipelines de CI/CD, permitindo que as etapas de build, push e deploy sejam executadas com permissões controladas. Essas credenciais são armazenadas de forma segura em GitHub Secrets, evitando exposição no código-fonte e nos arquivos de configuração.
+
+- A comunicação entre serviços ocorre em sub-redes privadas, protegidas por Security Groups e AWS Private Link, assegurando que o tráfego interno não transite pela internet pública. Além disso, segredos e variáveis sensíveis — como tokens, senhas e endpoints — são gerenciados via Secrets Manager, eliminando a necessidade de armazenar informações críticas no repositório.
+
+- No repositório, as branchs protegidas garantem que apenas código revisado e validado seja implantado em produção.
+Essas práticas asseguram um equilíbrio entre segurança, controle operacional e agilidade nos deploys, mantendo o ambiente protegido e padronizado em todas as etapas do ciclo de vida da aplicação.
 
 ---
 
