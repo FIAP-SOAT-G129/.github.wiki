@@ -62,8 +62,11 @@ _Completar com políticas de segurança aplicadas, uso de Secrets, IAM roles e p
 ---
 
 ## 📊 Diagrama Arquitetural
+Abaixo está o diagrama da arquitetura em nuvem que representa o fluxo completo da aplicação, desde o acesso via API até a persistência de dados
 
-_Completar com link/figura de arquitetura em cloud, integrando banco, API Gateway, Lambda, Kubernetes e Terraform._
+![Diagrama da arquitetura Cloud](https://github.com/FIAP-SOAT-G129/.github/blob/main/AWS%20Diagram.png)
+
+- 🔗 [Figma do Diagrama](https://www.figma.com/board/C7lP8eyngXCASfusUfbuQT/AWS-Diagram?node-id=8-1823&t=fOcUvV5uzxkjtnI1-1) 
 
 ---
 
@@ -72,6 +75,7 @@ _Completar com link/figura de arquitetura em cloud, integrando banco, API Gatewa
 - [Infra Foundation](https://github.com/FIAP-SOAT-G129/infra-foundation-fase3)  
 - [Infra Database](https://github.com/FIAP-SOAT-G129/infra-database-fase3)  
 - [API Gateway + Lambda](https://github.com/FIAP-SOAT-G129/infra-apigateway-lambda)  
+- [Fast Food - Fase 3](https://github.com/FIAP-SOAT-G129/fastfood-fase3)
 
 ---
 
