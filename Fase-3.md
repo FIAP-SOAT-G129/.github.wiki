@@ -76,9 +76,9 @@ Para melhor visualização da modelagem, utilize o diagrama abaixo ou acesse pel
 
 - As credenciais da AWS são utilizadas diretamente nos pipelines de CI/CD, permitindo que as etapas de build, push e deploy sejam executadas com permissões controladas. Essas credenciais são armazenadas de forma segura em GitHub Secrets, evitando exposição no código-fonte e nos arquivos de configuração.
 
-- A comunicação entre serviços ocorre em sub-redes privadas, protegidas por Security Groups e AWS Private Link, assegurando que o tráfego interno não transite pela internet pública. Além disso, segredos e variáveis sensíveis — como tokens, senhas e endpoints — são gerenciados via Secrets Manager, eliminando a necessidade de armazenar informações críticas no repositório.
+- A comunicação entre serviços ocorre em sub-redes privadas e protegidas por Security Groups, assegurando que o tráfego interno não transite pela internet pública. Além disso, segredos e variáveis sensíveis — como tokens e senhas — são gerenciados via Secrets Manager, eliminando a necessidade de armazenar informações críticas no repositório.
 
-- No repositório, as branchs protegidas garantem que apenas código revisado e validado seja implantado em produção. As seguintes regras são implementadas nas principais branchs dos repositórios(main)
+- No repositório, as branchs protegidas garantem que apenas código revisado e validado seja implantado em produção. As seguintes regras são implementadas nas principais branchs dos repositórios (main)
 
 Configuração do ruleset (base-ruleset-main)
 
@@ -99,16 +99,32 @@ Abaixo está o diagrama da arquitetura em nuvem que representa o fluxo completo 
 
 ## 🔗 Repositórios do Projeto
 
-- [Infra Foundation](https://github.com/FIAP-SOAT-G129/infra-foundation-fase3)  
-- [Infra Database](https://github.com/FIAP-SOAT-G129/infra-database-fase3)  
-- [Infra EKS + ECR](https://github.com/FIAP-SOAT-G129/infra-eks-fase3)  
-- [API Gateway + Lambda](https://github.com/FIAP-SOAT-G129/infra-apigateway-lambda)  
-- [Fast Food - Fase 3](https://github.com/FIAP-SOAT-G129/fastfood-fase3)
+Você pode acessar o código-fonte completo dessa terceira fase do projeto através dos repositórios no GitHub:
 
-
+- [➡️ Fast Food - Fase 3](https://github.com/FIAP-SOAT-G129/fastfood-fase3)
+- [➡️ Infra Foundation](https://github.com/FIAP-SOAT-G129/infra-foundation-fase3)  
+- [➡️ Infra Database](https://github.com/FIAP-SOAT-G129/infra-database-fase3)  
+- [➡️ Infra EKS + ECR](https://github.com/FIAP-SOAT-G129/infra-eks-fase3)  
+- [➡️ API Gateway + Lambda](https://github.com/FIAP-SOAT-G129/infra-apigateway-lambda)  
 
 ---
 
 ## 🎥 Vídeo de Apresentação
 
-_Completar com link para o vídeo de apresentação da arquitetura, pipelines e funcionamento da solução._
+Neste vídeo demonstrativo, apresentamos a solução desenvolvida para a lanchonete, com foco na **arquitetura limpa**, além de destacar o funcionamento da API e a infraestrutura moderna adotada para garantir **escalabilidade, resiliência e manutenção eficiente**.
+
+O vídeo evidencia como o sistema responde sob demanda crescente, mostra o funcionamento dos principais **endpoints REST**, e detalha a **execução da aplicação utilizando Kubernetes (K8s)** com suporte a recursos como autoescalonamento, balanceamento de carga e configuração segura por meio de Helm Charts.
+
+Além disso, é apresentada a integração com o serviço de pagamento **Mercado Pago**, destacando a implementação do **webhook** responsável por receber e processar notificações de status de pagamento em tempo real.
+
+### 🔧 Conteúdo Demonstrado
+
+- Visão geral da arquitetura limpa e hexagonal aplicada ao projeto
+- Funcionamento e testes dos principais endpoints REST da API
+- Execução e gerenciamento da aplicação via **Kubernetes**, com Helm para provisionamento
+- Estratégias de autoescalonamento, balanceamento de carga e persistência de dados
+- Integração com o Mercado Pago via webhook de notificação de pagamento
+
+### ▶️ Assista ao vídeo
+
+[![Clique para assistir ao vídeo](https://img.youtube.com/vi/N4QN3SHbjPA/mqdefault.jpg)](https://www.youtube.com/watch?v=N4QN3SHbjPA)
