@@ -91,7 +91,7 @@ Essas práticas asseguram um equilíbrio entre segurança, controle operacional 
 ## 📊 Diagrama Arquitetural
 Abaixo está o diagrama da arquitetura em nuvem que representa o fluxo completo da aplicação, desde o acesso via API até a persistência de dados
 
-![Diagrama da arquitetura Cloud](https://github.com/FIAP-SOAT-G129/.github/blob/main/AWS%20Diagram.png)
+![Diagrama da arquitetura Cloud](https://github.com/user-attachments/assets/5484c492-0175-4746-9e6b-fc0640e0e321)
 
 - 🔗 [Figma do Diagrama](https://www.figma.com/board/C7lP8eyngXCASfusUfbuQT/AWS-Diagram?node-id=8-1823&t=fOcUvV5uzxkjtnI1-1) 
 
