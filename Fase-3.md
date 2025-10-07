@@ -101,8 +101,11 @@ Abaixo está o diagrama da arquitetura em nuvem que representa o fluxo completo 
 
 - [Infra Foundation](https://github.com/FIAP-SOAT-G129/infra-foundation-fase3)  
 - [Infra Database](https://github.com/FIAP-SOAT-G129/infra-database-fase3)  
+- [Infra EKS + ECR](https://github.com/FIAP-SOAT-G129/infra-eks-fase3)  
 - [API Gateway + Lambda](https://github.com/FIAP-SOAT-G129/infra-apigateway-lambda)  
 - [Fast Food - Fase 3](https://github.com/FIAP-SOAT-G129/fastfood-fase3)
+
+
 
 ---
 
