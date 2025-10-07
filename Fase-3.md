@@ -78,7 +78,12 @@ Para melhor visualização da modelagem, utilize o diagrama abaixo ou acesse pel
 
 - A comunicação entre serviços ocorre em sub-redes privadas, protegidas por Security Groups e AWS Private Link, assegurando que o tráfego interno não transite pela internet pública. Além disso, segredos e variáveis sensíveis — como tokens, senhas e endpoints — são gerenciados via Secrets Manager, eliminando a necessidade de armazenar informações críticas no repositório.
 
-- No repositório, as branchs protegidas garantem que apenas código revisado e validado seja implantado em produção.
+- No repositório, as branchs protegidas garantem que apenas código revisado e validado seja implantado em produção. As seguintes regras são implementadas nas principais branchs dos repositórios(main)
+
+Configuração do ruleset (base-ruleset-main)
+
+![ruleset-main-branch](https://github.com/FIAP-SOAT-G129/.github/blob/main/branch%20rules.png)
+
 Essas práticas asseguram um equilíbrio entre segurança, controle operacional e agilidade nos deploys, mantendo o ambiente protegido e padronizado em todas as etapas do ciclo de vida da aplicação.
 
 ---
