@@ -65,6 +65,14 @@ Para melhor visualização da modelagem, utilize o diagrama abaixo ou acesse pel
 
 - Toda comunicação entre serviços ocorre de forma privada via AWS Private Link, mantendo o tráfego interno dentro da VPC.
 
+---
+
+## 📊 Diagrama Arquitetural
+Abaixo está o diagrama da arquitetura em nuvem que representa o fluxo completo da aplicação, desde o acesso via API até a persistência de dados
+
+![Diagrama da arquitetura Cloud](https://github.com/user-attachments/assets/ac1ec071-7b8e-4b07-b3fa-d5cf38bd51ab)
+
+- 🔗 [Figma do Diagrama](https://www.figma.com/board/C7lP8eyngXCASfusUfbuQT/AWS-Diagram?node-id=8-1823&t=fOcUvV5uzxkjtnI1-1) 
 
 ---
 
@@ -85,15 +93,6 @@ Configuração do ruleset (base-ruleset-main)
 ![ruleset-main-branch](https://github.com/FIAP-SOAT-G129/.github/blob/main/branch%20rules.png)
 
 Essas práticas asseguram um equilíbrio entre segurança, controle operacional e agilidade nos deploys, mantendo o ambiente protegido e padronizado em todas as etapas do ciclo de vida da aplicação.
-
----
-
-## 📊 Diagrama Arquitetural
-Abaixo está o diagrama da arquitetura em nuvem que representa o fluxo completo da aplicação, desde o acesso via API até a persistência de dados
-
-![Diagrama da arquitetura Cloud](https://github.com/user-attachments/assets/ac1ec071-7b8e-4b07-b3fa-d5cf38bd51ab)
-
-- 🔗 [Figma do Diagrama](https://www.figma.com/board/C7lP8eyngXCASfusUfbuQT/AWS-Diagram?node-id=8-1823&t=fOcUvV5uzxkjtnI1-1) 
 
 ---
 
