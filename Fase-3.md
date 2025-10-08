@@ -127,4 +127,38 @@ Além disso, é apresentada a integração com o serviço de pagamento **Mercado
 
 ### ▶️ Assista ao vídeo
 
+Neste vídeo demonstrativo, apresentamos a evolução da solução desenvolvida para a lanchonete na Fase 3, destacando a migração para uma arquitetura híbrida que combina serviços serverless com containers gerenciados, além de uma infraestrutura como código totalmente automatizada e escalável na AWS.
+
+O vídeo evidencia como o sistema evoluiu para uma arquitetura mais robusta e enterprise-ready, demonstrando a integração entre API Gateway, AWS Lambda, Amazon EKS e RDS, com foco em alta disponibilidade, segurança e governança de infraestrutura.
+
+Além disso, é apresentada a implementação de autenticação JWT via Lambda, provisionamento automatizado via Terraform e pipelines CI/CD para garantir qualidade e rastreabilidade em todas as mudanças de infraestrutura.
+
+## 🔧 Conteúdo Demonstrado
+Arquitetura Serverless e Containerizada:
+
+Implementação de API Gateway como ponto de entrada unificado
+Funções Lambda para autenticação e login com JWT
+Amazon EKS para orquestração da aplicação Java Spring Boot
+Amazon ECR para registry de imagens Docker
+Infraestrutura como Código:
+
+Terraform modularizado para provisionamento de toda infraestrutura AWS
+Quatro módulos independentes: Foundation (VPC/Redes), Database (RDS), EKS/ECR e API Gateway/Lambda
+Backend remoto S3 para gerenciamento de estado distribuído
+Segurança e Governança:
+
+AWS Secrets Manager para gestão segura de credenciais e chaves JWT
+Security Groups dedicados para cada camada da aplicação
+VPC Link para comunicação segura entre API Gateway e EKS via Network Load Balancer
+Automação e CI/CD:
+
+Pipelines GitHub Actions para validação, planejamento e aplicação da infraestrutura
+Helm Charts para deployment automatizado no Kubernetes
+Autoescalonamento baseado em CPU e memória via HPA (Horizontal Pod Autoscaler)
+Integração e Conectividade:
+
+Network Load Balancer para distribuição de tráfego no EKS
+Integração entre serviços serverless (Lambda) e containerizados (EKS)
+Endpoints públicos e privados com controle de acesso via JWT
+
 [![Clique para assistir ao vídeo](https://img.youtube.com/vi/N4QN3SHbjPA/mqdefault.jpg)](https://www.youtube.com/watch?v=N4QN3SHbjPA)
