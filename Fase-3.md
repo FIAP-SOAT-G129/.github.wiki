@@ -110,55 +110,24 @@ Você pode acessar o código-fonte completo dessa terceira fase do projeto atrav
 ---
 
 ## 🎥 Vídeo de Apresentação
+Neste vídeo demonstrativo, apresentamos a evolução da solução desenvolvida para a lanchonete na Fase 3, destacando a migração para uma arquitetura híbrida que combina serviços serverless com containers gerenciados, além de uma infraestrutura como código totalmente automatizada e escalável na AWS.
 
-Neste vídeo demonstrativo, apresentamos a solução desenvolvida para a lanchonete, com foco na **arquitetura limpa**, além de destacar o funcionamento da API e a infraestrutura moderna adotada para garantir **escalabilidade, resiliência e manutenção eficiente**.
+O vídeo evidencia como o sistema evoluiu para uma arquitetura mais robusta e enterprise-ready, mostrando a integração entre API Gateway, AWS Lambda, Amazon EKS e RDS, com foco em alta disponibilidade, segurança e governança da infraestrutura.
 
-O vídeo evidencia como o sistema responde sob demanda crescente, mostra o funcionamento dos principais **endpoints REST**, e detalha a **execução da aplicação utilizando Kubernetes (K8s)** com suporte a recursos como autoescalonamento, balanceamento de carga e configuração segura por meio de Helm Charts.
-
-Além disso, é apresentada a integração com o serviço de pagamento **Mercado Pago**, destacando a implementação do **webhook** responsável por receber e processar notificações de status de pagamento em tempo real.
+Além disso, é apresentada a implementação de autenticação JWT via Lambda, o provisionamento automatizado com Terraform e pipelines CI/CD para garantir qualidade, rastreabilidade e consistência em todas as mudanças de infraestrutura.
 
 ### 🔧 Conteúdo Demonstrado
 
-- Visão geral da arquitetura limpa e hexagonal aplicada ao projeto
-- Funcionamento e testes dos principais endpoints REST da API
-- Execução e gerenciamento da aplicação via **Kubernetes**, com Helm para provisionamento
-- Estratégias de autoescalonamento, balanceamento de carga e persistência de dados
-- Integração com o Mercado Pago via webhook de notificação de pagamento
+- Arquitetura híbrida com serviços serverless e containerizados
+- API Gateway como ponto de entrada unificado e funções Lambda para autenticação JWT
+- Orquestração da aplicação Java Spring Boot via Amazon EKS e registro de imagens no Amazon ECR
+- Provisionamento automatizado da infraestrutura com Terraform modularizado
+- Gestão segura de credenciais e chaves via AWS Secrets Manager
+- Comunicação segura entre API Gateway e EKS via VPC Link e Network Load Balancer
+- Pipelines CI/CD com GitHub Actions e deploy automatizado via Helm Charts
+- Autoescalonamento de pods no Kubernetes com base em CPU e memória
+- Integração e conectividade entre serviços serverless e containerizados, com endpoints públicos e privados controlados por JWT
 
 ### ▶️ Assista ao vídeo
-
-Neste vídeo demonstrativo, apresentamos a evolução da solução desenvolvida para a lanchonete na Fase 3, destacando a migração para uma arquitetura híbrida que combina serviços serverless com containers gerenciados, além de uma infraestrutura como código totalmente automatizada e escalável na AWS.
-
-O vídeo evidencia como o sistema evoluiu para uma arquitetura mais robusta e enterprise-ready, demonstrando a integração entre API Gateway, AWS Lambda, Amazon EKS e RDS, com foco em alta disponibilidade, segurança e governança de infraestrutura.
-
-Além disso, é apresentada a implementação de autenticação JWT via Lambda, provisionamento automatizado via Terraform e pipelines CI/CD para garantir qualidade e rastreabilidade em todas as mudanças de infraestrutura.
-
-## 🔧 Conteúdo Demonstrado
-Arquitetura Serverless e Containerizada:
-
-Implementação de API Gateway como ponto de entrada unificado
-Funções Lambda para autenticação e login com JWT
-Amazon EKS para orquestração da aplicação Java Spring Boot
-Amazon ECR para registry de imagens Docker
-Infraestrutura como Código:
-
-Terraform modularizado para provisionamento de toda infraestrutura AWS
-Quatro módulos independentes: Foundation (VPC/Redes), Database (RDS), EKS/ECR e API Gateway/Lambda
-Backend remoto S3 para gerenciamento de estado distribuído
-Segurança e Governança:
-
-AWS Secrets Manager para gestão segura de credenciais e chaves JWT
-Security Groups dedicados para cada camada da aplicação
-VPC Link para comunicação segura entre API Gateway e EKS via Network Load Balancer
-Automação e CI/CD:
-
-Pipelines GitHub Actions para validação, planejamento e aplicação da infraestrutura
-Helm Charts para deployment automatizado no Kubernetes
-Autoescalonamento baseado em CPU e memória via HPA (Horizontal Pod Autoscaler)
-Integração e Conectividade:
-
-Network Load Balancer para distribuição de tráfego no EKS
-Integração entre serviços serverless (Lambda) e containerizados (EKS)
-Endpoints públicos e privados com controle de acesso via JWT
 
 [![Clique para assistir ao vídeo](https://img.youtube.com/vi/N4QN3SHbjPA/mqdefault.jpg)](https://www.youtube.com/watch?v=N4QN3SHbjPA)
