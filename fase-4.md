@@ -1,6 +1,6 @@
 # 4️⃣ Entrega Fase 4
 
-### 📐Arquitetura Distribuída
+## 📐Arquitetura Distribuída
 
 ---
 
