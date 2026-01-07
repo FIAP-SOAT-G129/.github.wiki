@@ -79,11 +79,6 @@ Cada pedido é persistido como um documento único, contendo todas as informaç�
 
 ---
 
-## 🧩 Situação Problema
-
-
----
-
 ## 🚀 Solução em Cloud
 - A solução foi desenvolvida na AWS Cloud para garantir escalabilidade, segurança e alta disponibilidade.
 
