@@ -85,13 +85,24 @@ Cada pedido é persistido como um documento único, contendo todas as informaç�
 ---
 
 ## 🚀 Solução em Cloud
+- A solução foi desenvolvida na AWS Cloud para garantir escalabilidade, segurança e alta disponibilidade.
+
+- O fluxo inicia no Amazon API Gateway, que atua como ponto de entrada seguro para todas as requisições externas. Ele direciona as chamadas para duas funções AWS Lambda que compõem o fluxo de autenticação e consulta de clientes:
+
+     - Lambda Login: Esta função Lambda é responsável por gerar tokens JWT (JSON Web Token) para autenticação de usuários no sistema. Ela recebe as credenciais do usuário e retorna um token assinado que pode ser utilizado para acessar recursos protegidos da aplicação.
+
+     - Lambda Auth: Esta Lambda funciona como um autorizador customizado para o API Gateway, implementando autenticação via JWT e controle de acesso baseado em roles
+
+- O serviço principal da aplicação é executado no Amazon EKS (Elastic Kubernetes Service), que fornece gerenciamento automatizado de contêineres e integração com o ECR (Elastic Container Registry), onde as imagens são armazenadas e versionadas. O Amazon RDS (PostgreSQL) é usado como banco de dados relacional principal dos serviços de Payment e Catalog, enquanto o MongoDB Atlas  serve como banco de dados NoSQL do serviço de Order.
 
 
 ---
 
 ## 🔒 Segurança e Boas Práticas
-
-
+- A arquitetura foi projetada com foco em segurança, isolamento de recursos e controle de acesso entre os componentes da solução.
+- A autenticação é centralizada no API Gateway, aonde a Lambda Login valida os dados recebidos, recupera a chave secreta de assinatura armazenada no AWS Secrets Manager e gera um token JWT com validade de 1 hora. O token é assinado utilizando o algoritmo HS256 e contém informações essenciais do usuário, como CPF e perfil de acesso.
+- Já a Lambda Auth é utilizada para validar tokens JWT e Roles antes de permitir o acesso às rotas protegidas, garantindo a integridade dos serviços.
+- A comunicação entre serviços ocorre em sub-redes privadas e protegidas por Security Groups, assegurando que o tráfego interno não transite pela internet pública. Além disso, segredos e variáveis sensíveis — como tokens e senhas — são gerenciados via Secrets Manager, eliminando a necessidade de armazenar informações críticas no repositório.
 - No repositório, as branchs protegidas garantem que apenas código revisado e validado seja implantado em produção. As seguintes regras são implementadas nas principais branchs dos repositórios (main)
 
 Configuração do ruleset (base-ruleset-main)
