@@ -126,4 +126,4 @@ Você pode acessar o código-fonte completo dessa terceira fase do projeto atrav
 
 ### ▶️ Assista ao vídeo
 
-[![Clique para assistir ao vídeo](https://img.youtube.com/vi/7mSlTTE_LB4/mqdefault.jpg)](https://www.youtube.com/watch?v=7mSlTTE_LB4)
+[![Clique para assistir ao vídeo](https://img.youtube.com/vi/YukAXJ7I9yc/mqdefault.jpg)](https://www.youtube.com/watch?v=YukAXJ7I9yc)
