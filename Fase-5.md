@@ -3,7 +3,7 @@
 ## 1. Projeto 👨‍💻
 
 O desafio foi construído como parte do Hackathon SOAT, Fase 5. Ela permite que usuários façam upload de vídeos, acompanhem o andamento do processamento e baixem um arquivo ZIP contendo os frames extraídos do vídeo.
-Todo o sistema é dividido em serviços independentes — o que chamamos de arquitetura de microserviços. Cada serviço tem uma função bem definida e se comunica com os demais de forma padronizada. Isso facilita a manutenção, o teste isolado de cada parte e a escalabilidade do sistema como um todo.
+Todo o sistema é dividido em serviços independentes. Cada serviço tem uma função bem definida e se comunica com os demais de forma padronizada. Isso facilita a manutenção, o teste isolado de cada parte e a escalabilidade do sistema como um todo.
 Um princípio adotado em todos os serviços é a Arquitetura Hexagonal (também chamada de Ports and Adapters). A ideia central é simples: a lógica de negócio nunca deve depender diretamente de detalhes de infraestrutura, como banco de dados ou serviço de mensagens. Isso garante que mudanças tecnológicas não impactem o núcleo da aplicação.
 A stack principal é Java 21 com Spring Boot.
 
@@ -87,5 +87,21 @@ Cada escolha aqui foi feita por um motivo. Esta seção explica o raciocínio po
 
 * Lógica de acesso a arquivos tem nuances de segurança importantes. Centralizar isso em uma biblioteca garante que todos os serviços que manipulam arquivos sigam as mesmas regras — sem duplicação de código e sem risco de um serviço esquecer de validar algo crítico.
 
-## 5. Fluxograma Visual
+## 5. Fluxograma Visual 🎞️
+
+## 6. Repositórios do Projeto  🔗
+
+Você pode acessar o código-fonte completo dessa terceira fase do projeto através dos repositórios no GitHub:
+
+- [➡️ Hackaton - Video Processing Worker](https://github.com/FIAP-SOAT-G129/hackathon-video-processing-worker-fase5)
+- [➡️ Hackaton - Video Service](https://github.com/FIAP-SOAT-G129/hackathon-video-ms-fase5)
+- [➡️ Hackaton - Storage Lib](https://github.com/FIAP-SOAT-G129/hackathon-storage-lib-fase5)
+- [➡️ Hackaton - Infra Service](https://github.com/FIAP-SOAT-G129/hackathon-infra-fase5)  
+- [➡️ Hackaton - Auth Service](https://github.com/FIAP-SOAT-G129/hackathon-auth-ms-fase5)
+
+## 7. Vídeo de Apresentação 🎥
+
+### Assista ao vídeo ▶️ 
+
+[![Clique para assistir ao vídeo](https://img.youtube.com/vi/YukAXJ7I9yc/mqdefault.jpg)](https://www.youtube.com/watch?v=YukAXJ7I9yc)  
 
