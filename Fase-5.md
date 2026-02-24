@@ -10,19 +10,22 @@ A stack principal é Java 21 com Spring Boot.
 ## 2. Repositórios🗂️
 O projeto é composto por cinco repositórios, cada um com uma responsabilidade clara.
 
-### 2.1 Auth-MS 
+### 2.1 Auth Service 
 
 * é o guardião do projeto Antes de qualquer usuário interagir com os vídeos, ele precisa se identificar — e é esse serviço que cuida disso. Ele expõe endpoints para cadastro, login e, após a autenticação bem-sucedida, emite um token JWT que o usuário usará nas demais chamadas.tes de qualquer usuário interagir com os vídeos, ele precisa se identificar — e é esse serviço que cuida disso. Ele expõe endpoints para cadastro, login e, após a autenticação bem-sucedida, emite um token JWT que o usuário usará nas demais chamadas.
+- [➡️ Hackaton - Auth Service](https://github.com/FIAP-SOAT-G129/hackathon-auth-ms-fase5)
 
-### 2.2 Video-ms
+### 2.2 Video Service 
 
 * É o ponto central do fluxo de vídeos. O usuário faz upload por aqui, consulta o status do processamento e, quando tudo estiver pronto, faz o download do ZIP. Por baixo dos panos, ele salva os metadados no banco, usa um cache para responder consultas de status rapidamente e delega o trabalho pesado de processamento para o Worker, via mensageria.
+- [➡️ Hackaton - Video Service](https://github.com/FIAP-SOAT-G129/hackathon-video-ms-fase5)
 
-### 2.3 Video-processing-ms
+### 2.3 Video Processing Worker
 
 * É o Worker — o serviço que faz o trabalho pesado. Ele fica escutando uma fila no RabbitMQ. Quando um novo pedido de processamento chega, ele pega o vídeo, usa o FFmpeg para extrair os frames e avisa o video-ms que terminou, publicando o resultado em outra fila.
+- [➡️ Hackaton - Video Processing Worker](https://github.com/FIAP-SOAT-G129/hackathon-video-processing-worker-fase5)
 
-### 2.4 Storage-Lib
+### 2.4 Storage Lib
 
 É uma biblioteca Java pura — não é um serviço rodando, mas um componente reutilizável que os microserviços importam. Ela centraliza toda a lógica de leitura e escrita de arquivos, com validações de segurança embutidas.
 Por que ela existe: sem ela, cada serviço precisaria reimplementar as mesmas regras de acesso a arquivos, incluindo proteções contra ataques como Path Traversal (quando um agente mal-intencionado tenta acessar arquivos fora do diretório permitido). A biblioteca resolve isso uma vez e disponibiliza para todos.
@@ -33,11 +36,12 @@ O que ela garante:
 * Entidades ricas: os objetos da biblioteca validam seus próprios dados no momento da criação — não é possível criar um objeto inválido.
 * Separação por tipo: vídeos e ZIPs têm espaços de armazenamento distintos, tanto logicamente quanto fisicamente.
 * Desacoplamento total: a lógica de negócio não sabe como os arquivos são armazenados de fato — isso é um detalhe da infraestrutura.
+- [➡️ Hackaton - Storage Lib](https://github.com/FIAP-SOAT-G129/hackathon-storage-lib-fase5)
 
-### 2.5 Infra-fase5
+### 2.5 Infra 
 
 * É o repositório que une tudo. Ele contém as configurações do Docker Compose para subir o ecossistema completo da plataforma: todos os microserviços, os bancos de dados, o broker de mensagens,Kong, o cache e o API Gateway.
-
+- [➡️ Hackaton - Infra Service](https://github.com/FIAP-SOAT-G129/hackathon-infra-fase5)  
 ## 3. Arquitetura 📋
 Aqui será apresentado a arquitetura do sistema e quais são as peças, por que elas existem separadas e como elas conversam entre si.
 
@@ -89,17 +93,8 @@ Cada escolha aqui foi feita por um motivo. Esta seção explica o raciocínio po
 
 ## 5. Fluxograma Visual 🎞️
 
-## 6. Repositórios do Projeto  🔗
 
-Você pode acessar o código-fonte completo dessa terceira fase do projeto através dos repositórios no GitHub:
-
-- [➡️ Hackaton - Video Processing Worker](https://github.com/FIAP-SOAT-G129/hackathon-video-processing-worker-fase5)
-- [➡️ Hackaton - Video Service](https://github.com/FIAP-SOAT-G129/hackathon-video-ms-fase5)
-- [➡️ Hackaton - Storage Lib](https://github.com/FIAP-SOAT-G129/hackathon-storage-lib-fase5)
-- [➡️ Hackaton - Infra Service](https://github.com/FIAP-SOAT-G129/hackathon-infra-fase5)  
-- [➡️ Hackaton - Auth Service](https://github.com/FIAP-SOAT-G129/hackathon-auth-ms-fase5)
-
-## 7. Vídeo de Apresentação 🎥
+## 6. Vídeo de Apresentação 🎥
 
 ### Assista ao vídeo ▶️ 
 
