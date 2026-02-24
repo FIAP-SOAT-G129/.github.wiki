@@ -13,6 +13,7 @@ Aqui você encontra a documentação das fases do desafio, tecnologias utilizada
 | 2️⃣ Fase 2 | **Clean Architecture + Kubernetes + Helm** | [📖 Acessar Wiki da Fase 2](https://github.com/FIAP-SOAT-G129/.github/wiki/Fase-2) |
 | 3️⃣ Fase 3 | **Infraestrutura como Código (Terraform) + Cloud + Pipelines CI/CD** | [📖 Acessar Wiki da Fase 3](https://github.com/FIAP-SOAT-G129/.github/wiki/Fase-3) |
 | 4️⃣ Fase 4 | **Arquitetura de Microsserviços + Cloud + Devops** | [📖 Acessar Wiki da Fase 4](https://github.com/FIAP-SOAT-G129/.github/wiki/Fase-4) |
+| 5️⃣ Fase 5 | **Mensageria + Microsserviços + Arquitetura Hexagonal** | [📖 Acessar Wiki da Fase 4](https://github.com/FIAP-SOAT-G129/.github/wiki/Fase-5) |
 
 ---
 
