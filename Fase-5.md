@@ -81,7 +81,7 @@ Cada escolha aqui foi feita por um motivo. Esta seção explica o raciocínio po
 
 ### 4.4 Por que Redis para cache de status?
 
-* Consultas de status tendem a ser frequentes — o usuário atualiza a tela repetidamente para saber se o processamento terminou. Responder essas consultas direto do banco de dados seria ineficiente. O Redis permite responder em microssegundos, sem sobrecarregar o PostgreSQL com leituras repetitivas.
+* Utilizamos o Redis para fazer o cache do e-mail do usuário, evitando que o sistema precise consultar o microsserviço de Autenticação toda vez que uma notificação for disparada. Isso reduz o tempo de resposta e evita sobrecarregar o serviço de login com requisições repetitivas, garantindo que o envio de mensagens seja muito mais rápido e independente.
 
 ### 4.5 Por que centralizar a segurança no Kong?
 
