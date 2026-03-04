@@ -91,8 +91,8 @@ Cada escolha aqui foi feita por um motivo. Esta seção explica o raciocínio po
 
 * Lógica de acesso a arquivos tem nuances de segurança importantes. Centralizar isso em uma biblioteca garante que todos os serviços que manipulam arquivos sigam as mesmas regras — sem duplicação de código e sem risco de um serviço esquecer de validar algo crítico.
 
-## 5. Fluxograma Visual 🎞️
-
+## 5. Fluxograma Visual 🖼️
+![Diagrama Relacional e Estrutural do Banco de Dados](https://github.com/FIAP-SOAT-G129/.github/blob/main/hackaton_diagram.png)
 
 ## 6. Vídeo de Apresentação 🎥
 
