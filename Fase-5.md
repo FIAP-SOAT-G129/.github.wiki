@@ -98,5 +98,5 @@ Cada escolha aqui foi feita por um motivo. Esta seção explica o raciocínio po
 
 ### Assista ao vídeo ▶️ 
 
-[![Clique para assistir ao vídeo](https://i9.ytimg.com/vi_webp/CnAqwdEMlbw/mq1.webp?sqp=COjQys0G-oaymwEmCMACELQB8quKqQMa8AEB-AH-CYAC0AWKAgwIABABGF8gXyhfMA8=&rs=AOn4CLC3LYgGttdsoPW7YbPBX9dCFEojUA)](https://youtu.be/CnAqwdEMlbw)  
+[![Clique para assistir ao vídeo](https://img.youtube.com/vi/CnAqwdEMlbw/maxresdefault.jpg)](https://youtu.be/CnAqwdEMlbw)  
 
